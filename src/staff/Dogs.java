@@ -8,6 +8,8 @@ package staff;
 import java.awt.Color;
 import java.sql.ResultSet;
 import javax.swing.table.DefaultTableModel;
+import main.UserSession;
+import main.landingForm;
 
 /**
  *
@@ -252,6 +254,11 @@ public void filterByHealthyAndReady() {
         jLabel1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
+        addWindowListener(new java.awt.event.WindowAdapter() {
+            public void windowActivated(java.awt.event.WindowEvent evt) {
+                formWindowActivated(evt);
+            }
+        });
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jPanel1.setBackground(new java.awt.Color(255, 255, 255));
@@ -482,6 +489,15 @@ public void filterByHealthyAndReady() {
     private void jTextField1KeyReleased(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jTextField1KeyReleased
     displayData(null);
     }//GEN-LAST:event_jTextField1KeyReleased
+
+    private void formWindowActivated(java.awt.event.WindowEvent evt) {//GEN-FIRST:event_formWindowActivated
+              if (UserSession.getName() == null || UserSession.getName().isEmpty()) {
+        javax.swing.JOptionPane.showMessageDialog(this, "Please log in first");
+        new landingForm().setVisible(true);  
+        this.dispose();  
+        return;  // exit the method, no need for inner if
+    }
+    }//GEN-LAST:event_formWindowActivated
 
     /**
      * @param args the command line arguments

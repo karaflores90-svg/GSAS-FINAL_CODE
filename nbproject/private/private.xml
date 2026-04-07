@@ -3,16 +3,34 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/editDogform.java</file>
-            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/staffdashboard.java</file>
-            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/adopters/surrender.java</file>
-            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/staffacc.java</file>
             <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/adminDashboard.java</file>
-            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/config/config.java</file>
-            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/adopters/surrenderList.java</file>
-            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/adoptersDashboard.java</file>
-            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/Dogs.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/adopters/surrender.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/reports.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/adopters/adoptersDashboard.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/ReportsFrame.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/adopters/adopteracc.java</file>
             <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/manageDogs.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/editDogform.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/addAdopters.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/staffacc.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/reports.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/adopters/application.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/adoptreq.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/adopters/surrenderList.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/surrenderReviewForm.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/adoptersDashboard.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/dogForm.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/updateUser.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/adopters/browsedogs.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/Dogs.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/staffdashboard.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/surrender.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/accounts.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/addUser.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/accountSettings.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/admin/userTable.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/CertificateFrame.java</file>
+            <file>file:/C:/Users/63912/OneDrive/Documents/gui_flores02/src/staff/adopters.java</file>
         </group>
     </open-files>
 </project-private>

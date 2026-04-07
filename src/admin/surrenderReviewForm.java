@@ -6,6 +6,8 @@
 package admin;
 
 import java.sql.SQLException;
+import main.UserSession;
+import main.landingForm;
 
 /**
  *
@@ -25,7 +27,7 @@ public String photoPath = "";
     
     jTextField1.setEditable(false); // Surrender ID
 jTextField9.setEditable(false); // Date Added
-jTextArea1.setEditable(false);  // Reason
+jTextPane1.setEditable(false);  // Reason
 }
   
  private void displayDetails() {
@@ -47,7 +49,7 @@ jTextArea1.setEditable(false);  // Reason
             jTextField2.setText(rs.getString("s_name"));
             jTextField3.setText(rs.getString("s_breed"));
             jTextField4.setText(rs.getString("s_age"));
-            jTextArea1.setText(rs.getString("s_reason"));
+            jTextPane1.setText(rs.getString("s_reason"));
             jTextField9.setText(rs.getString("s_date"));
             jComboBox3.setSelectedItem(rs.getString("s_healthstat"));
             jComboBox4.setSelectedItem(rs.getString("s_status"));
@@ -112,11 +114,16 @@ jTextArea1.setEditable(false);  // Reason
         jButton3 = new javax.swing.JButton();
         jComboBox3 = new javax.swing.JComboBox<>();
         jComboBox4 = new javax.swing.JComboBox<>();
-        jScrollPane1 = new javax.swing.JScrollPane();
-        jTextArea1 = new javax.swing.JTextArea();
         jButton4 = new javax.swing.JButton();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        jTextPane1 = new javax.swing.JTextPane();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        addWindowListener(new java.awt.event.WindowAdapter() {
+            public void windowActivated(java.awt.event.WindowEvent evt) {
+                formWindowActivated(evt);
+            }
+        });
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jPanel1.setBackground(new java.awt.Color(255, 255, 255));
@@ -235,16 +242,6 @@ jTextArea1.setEditable(false);  // Reason
         });
         jPanel3.add(jComboBox4, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 140, 200, 40));
 
-        jScrollPane1.setHorizontalScrollBarPolicy(javax.swing.ScrollPaneConstants.HORIZONTAL_SCROLLBAR_NEVER);
-        jScrollPane1.setVerticalScrollBarPolicy(javax.swing.ScrollPaneConstants.VERTICAL_SCROLLBAR_NEVER);
-
-        jTextArea1.setEditable(false);
-        jTextArea1.setColumns(20);
-        jTextArea1.setRows(5);
-        jScrollPane1.setViewportView(jTextArea1);
-
-        jPanel3.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 260, 200, 110));
-
         jButton4.setBackground(new java.awt.Color(204, 153, 255));
         jButton4.setFont(new java.awt.Font("Times New Roman", 0, 18)); // NOI18N
         jButton4.setText("Reject");
@@ -254,6 +251,10 @@ jTextArea1.setEditable(false);  // Reason
             }
         });
         jPanel3.add(jButton4, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 400, 100, 40));
+
+        jScrollPane2.setViewportView(jTextPane1);
+
+        jPanel3.add(jScrollPane2, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 260, 200, 110));
 
         jPanel1.add(jPanel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 60, 740, 480));
 
@@ -316,6 +317,15 @@ jTextArea1.setEditable(false);  // Reason
         // TODO add your handling code here:
     }//GEN-LAST:event_jButton4ActionPerformed
 
+    private void formWindowActivated(java.awt.event.WindowEvent evt) {//GEN-FIRST:event_formWindowActivated
+             if (UserSession.getName() == null || UserSession.getName().isEmpty()) {
+        javax.swing.JOptionPane.showMessageDialog(this, "Please log in first");
+        new landingForm().setVisible(true);  
+        this.dispose();  
+        return;  // exit the method, no need for inner if
+    }
+    }//GEN-LAST:event_formWindowActivated
+
     public static void main(String args[]) {
     // ... (keep the Nimbus look and feel code) ...
 
@@ -348,12 +358,12 @@ jTextArea1.setEditable(false);  // Reason
     private javax.swing.JPanel jPanel2;
     private javax.swing.JPanel jPanel3;
     private javax.swing.JPanel jPanel4;
-    private javax.swing.JScrollPane jScrollPane1;
-    private javax.swing.JTextArea jTextArea1;
+    private javax.swing.JScrollPane jScrollPane2;
     private javax.swing.JTextField jTextField1;
     private javax.swing.JTextField jTextField2;
     private javax.swing.JTextField jTextField3;
     private javax.swing.JTextField jTextField4;
     private javax.swing.JTextField jTextField9;
+    private javax.swing.JTextPane jTextPane1;
     // End of variables declaration//GEN-END:variables
 }

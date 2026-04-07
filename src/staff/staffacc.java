@@ -5,6 +5,7 @@ import main.UserSession;
 
 import admin.editProf;
 import main.WelcomePage;
+import main.landingForm;
 
 public class staffacc extends javax.swing.JFrame {
 
@@ -115,6 +116,11 @@ public javax.swing.ImageIcon resizeImage(String imgPath, byte[] pic) {
         jLabel22 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        addWindowListener(new java.awt.event.WindowAdapter() {
+            public void windowActivated(java.awt.event.WindowEvent evt) {
+                formWindowActivated(evt);
+            }
+        });
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jPanel1.setBackground(new java.awt.Color(255, 255, 255));
@@ -458,6 +464,15 @@ public javax.swing.ImageIcon resizeImage(String imgPath, byte[] pic) {
     private void jPanel9MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_jPanel9MouseClicked
    
     }//GEN-LAST:event_jPanel9MouseClicked
+
+    private void formWindowActivated(java.awt.event.WindowEvent evt) {//GEN-FIRST:event_formWindowActivated
+              if (UserSession.getName() == null || UserSession.getName().isEmpty()) {
+        javax.swing.JOptionPane.showMessageDialog(this, "Please log in first");
+        new landingForm().setVisible(true);  
+        this.dispose();  
+        return;  // exit the method, no need for inner if
+    }
+    }//GEN-LAST:event_formWindowActivated
 
     /**
      * @param args the command line arguments

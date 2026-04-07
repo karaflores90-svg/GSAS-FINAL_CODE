@@ -5,6 +5,9 @@
  */
 package staff;
 
+import main.UserSession;
+import main.landingForm;
+
 /**
  *
  * @author elinapajo
@@ -157,6 +160,11 @@ public class CertificateFrame extends javax.swing.JFrame {
         jLabel43 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
+        addWindowListener(new java.awt.event.WindowAdapter() {
+            public void windowActivated(java.awt.event.WindowEvent evt) {
+                formWindowActivated(evt);
+            }
+        });
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jPanel1.setBackground(new java.awt.Color(255, 255, 255));
@@ -338,6 +346,15 @@ public class CertificateFrame extends javax.swing.JFrame {
         pack();
         setLocationRelativeTo(null);
     }// </editor-fold>//GEN-END:initComponents
+
+    private void formWindowActivated(java.awt.event.WindowEvent evt) {//GEN-FIRST:event_formWindowActivated
+              if (UserSession.getName() == null || UserSession.getName().isEmpty()) {
+        javax.swing.JOptionPane.showMessageDialog(this, "Please log in first");
+        new landingForm().setVisible(true);  
+        this.dispose();  
+        return;  // exit the method, no need for inner if
+    }
+    }//GEN-LAST:event_formWindowActivated
 
     /**
      * @param args the command line arguments

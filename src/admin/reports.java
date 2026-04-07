@@ -5,6 +5,9 @@
  */
 package admin;
 
+import main.UserSession;
+import main.landingForm;
+
 /**
  *
  * @author elinapajo
@@ -141,6 +144,11 @@ public class reports extends javax.swing.JFrame {
         jButton5 = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        addWindowListener(new java.awt.event.WindowAdapter() {
+            public void windowActivated(java.awt.event.WindowEvent evt) {
+                formWindowActivated(evt);
+            }
+        });
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jPanel1.setBackground(new java.awt.Color(255, 255, 255));
@@ -311,6 +319,15 @@ public class reports extends javax.swing.JFrame {
     }
 
     }//GEN-LAST:event_jTextField1KeyReleased
+
+    private void formWindowActivated(java.awt.event.WindowEvent evt) {//GEN-FIRST:event_formWindowActivated
+              if (UserSession.getName() == null || UserSession.getName().isEmpty()) {
+        javax.swing.JOptionPane.showMessageDialog(this, "Please log in first");
+        new landingForm().setVisible(true);  
+        this.dispose();  
+        return;  // exit the method, no need for inner if
+    }
+    }//GEN-LAST:event_formWindowActivated
 
     /**
      * @param args the command line arguments

@@ -6,6 +6,8 @@
 package admin;
 
 import javax.swing.JOptionPane;
+import main.UserSession;
+import main.landingForm;
 
 /**
  *
@@ -104,6 +106,11 @@ jLabel10.addMouseListener(new java.awt.event.MouseAdapter() {
         jComboBox4 = new javax.swing.JComboBox<>();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        addWindowListener(new java.awt.event.WindowAdapter() {
+            public void windowActivated(java.awt.event.WindowEvent evt) {
+                formWindowActivated(evt);
+            }
+        });
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jPanel1.setBackground(new java.awt.Color(255, 255, 255));
@@ -286,8 +293,20 @@ jLabel10.addMouseListener(new java.awt.event.MouseAdapter() {
         manageDogs md = new manageDogs();
     md.setVisible(true);
     this.dispose();
-    }//GEN-LAST:event_jButton2ActionPerformed
     }
+    
+    }//GEN-LAST:event_jButton2ActionPerformed
+
+    private void formWindowActivated(java.awt.event.WindowEvent evt) {//GEN-FIRST:event_formWindowActivated
+      if (UserSession.getName() == null || UserSession.getName().isEmpty()) {
+        javax.swing.JOptionPane.showMessageDialog(this, "Please log in first");
+        new landingForm().setVisible(true);  
+        this.dispose();  
+        return;  // exit the method, no need for inner if
+    }
+
+    }//GEN-LAST:event_formWindowActivated
+
     /**
      * @param args the command line arguments
      */
@@ -321,7 +340,7 @@ jLabel10.addMouseListener(new java.awt.event.MouseAdapter() {
                 new dogForm().setVisible(true);
             }
         });
-    }
+}
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton jButton1;
